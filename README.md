@@ -6,8 +6,6 @@ model of the network in Batfish and 58 tests on a real booted copy of the fabric
 merge. A deploy agent on the server then pulls the approved commit and rolls it out router by
 router, canary first, with automatic rollback.
 
-Live status of the running fabric: **https://cicd.touseefahmed.com**
-
 ```
                     spine1                           spine2                   AS 65100
           (every leaf and border has one cable to each spine)
